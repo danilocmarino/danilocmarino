@@ -8,6 +8,7 @@
 
 - BSc Computing student at Bath Spa University.
 - Google Cybersecurity Professional Certificate holder.
+- Introduction to Cybersecurity-Cisco Networking Academy holder.
 - Currently completing the TryHackMe SOC Level 1 learning path.
 - Developing practical skills in threat detection, security monitoring and incident response.
 - Previous professional experience in banking at Itaú Bank, Brazil.
