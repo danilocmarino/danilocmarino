@@ -34,7 +34,7 @@
 
 - Google Cybersecurity Professional Certificate
 - Cisco Introduction to Cybersecurity
-- TryHackMe SOC Level 1 — In Progress
+- TryHackMe SOC Level 1 
 - TryHackMe Windows Guardian Badge
 
 ## Connect With Me
